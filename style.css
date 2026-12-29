@@ -5,7 +5,6 @@ body {
     padding: 20px;
     color: #263b52;
 }
-
 .container {
     width: 95%;
     margin: auto;
@@ -15,7 +14,6 @@ body {
     border-radius: 12px;
     min-height: 250px;
 }
-
 h2 {
     background-color: #102f54;
     color: white;
@@ -24,13 +22,11 @@ h2 {
     border-radius: 10px;
     font-size: 22px;
 }
-
 .description {
     font-size: 12px;
     color: #526477;
     margin: 12px 5px 20px 5px;
 }
-
 table {
     width: 85%;
     margin: auto;
@@ -38,7 +34,6 @@ table {
     font-size: 12px;
     text-align: left;
 }
-
 th {
     background-color: #2877bd;
     color: white;
@@ -46,24 +41,19 @@ th {
     border: 1px solid #b8c6d6;
     font-weight: bold;
 }
-
 td {
     background-color: #edf4fb;
     border: 1px solid #9eb4ca;
     padding: 9px;
 }
-
 td b {
     font-weight: bold;
 }
-
-
 .practical {
     background-color: #edf4fb;
     color: #9eb4ca;
     font-weight: bold;
 }
-
 .theory {
     background-color: #edf4fb;
     color: #9eb4ca;
